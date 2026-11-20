@@ -5,7 +5,7 @@ Full-stack engineer in Jeddah. I build and run web products with TypeScript, Rea
 **Live now**
 
 - [Etamyd](https://etamyd.com) — multi-tenant training platform (team)
-- [CornerTill](https://cornertill.com) — cloud point of sale · [repo](https://github.com/Ahmad-Alkaf/CornerTill) [![GitHub stars](https://img.shields.io/github/stars/Ahmad-Alkaf/CornerTill?style=social)](https://github.com/Ahmad-Alkaf/CornerTill)
+- [CornerTill](https://cornertill.com) — cloud point of sale · [![GitHub stars](https://img.shields.io/github/stars/Ahmad-Alkaf/CornerTill?style=social)](https://github.com/Ahmad-Alkaf/CornerTill)
 - [PDF Anvil](https://pdf-anvil.com) — PDF tools that run in the browser · [repo](https://github.com/Ahmad-Alkaf/pdf-anvil)
 - [SetupForge](https://setup-forge.com) — one installer for many Windows apps
 - [QR Anvil](https://qr-anvil.com) — QR codes with scan tracking · [repo](https://github.com/Ahmad-Alkaf/qr-anvil)
