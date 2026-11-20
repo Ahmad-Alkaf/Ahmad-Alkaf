@@ -1,43 +1,39 @@
 # Ahmed Alkaf
 
-**Software Engineer.** Four years shipping production systems with TypeScript, React, Next.js, Node.js, tRPC, Prisma, and PostgreSQL — across QA automation, full-stack web platforms, and DevOps.
+**Full-stack software engineer.** I build web products with TypeScript, React, Next.js, Node.js, and PostgreSQL, and I ship them to production. 4 years of experience.
 
-I like turning messy real-world problems into shipped products — from a system used daily by an autism-care charity to a cloud POS with subscription billing.
+Five products are live today, from a multi-tenant SaaS built in a team to a cloud point-of-sale system and web tools that I run myself under **[KafLabs](https://kaflabs.com)**.
 
 ---
 
-## Selected projects
+## Products in production
 
-### Public
+**[Etamyd](https://etamyd.com)** &nbsp;·&nbsp; `TanStack Start` `React` `TypeScript` `Prisma` `PostgreSQL` `Better Auth` `Playwright` `Vitest` `Docker`
+Multi-tenant platform for training organizations: programs, enrollment, attendance, trainers, and bilingual certificates that anyone can verify by QR code. Arabic-first (RTL) and English. One of two engineers, with a product manager; I own the trainer invite and portal, registration forms, bulk Excel import, organization administration, the test and CI base, and the landing page. Live at **[etamyd.com](https://etamyd.com)** (private repo).
 
-**[ACTS — Autism Children Technical System](https://github.com/Ahgaff-Level4/ACTS)** &nbsp;·&nbsp; `NestJS` `Angular` `MySQL` `Docker`
-Final-year capstone deployed at the Hadramout Foundation for Autism. Goal-assignment, progress-tracking, and evaluation tooling for trainers, with weekly / monthly / annual reports for parents. Bilingual Arabic / English, role-tailored vertical activity timeline, and database backup / restore. **Won the Gold Medal among 174 international projects at the RIPC Poster Competition (Feb 2023).**
+**[CornerTill](https://github.com/Ahmad-Alkaf/CornerTill)** (formerly Laptop POS) &nbsp;·&nbsp; <a href="https://github.com/Ahmad-Alkaf/CornerTill"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Ahmad-Alkaf/CornerTill?style=social" /></a> &nbsp;·&nbsp; `Laravel` `React` `TypeScript` `Inertia` `MySQL` `Docker`
+Cloud point-of-sale system for retail stores: inventory, checkout, bills, and sales dashboards. Multi-role store accounts (Cashier, Maintainer, Owner), a full Arabic RTL layout with an English / Arabic switch, and Google sign-in. Auto-deploy, hourly and daily database backups with a tested restore, and uptime monitoring. Live as a free beta at **[cornertill.com](https://cornertill.com)**.
 
-**[Laptop POS](https://github.com/laravel-aaa/Laptop-POS)** &nbsp;·&nbsp; <a href="https://github.com/laravel-aaa/Laptop-POS"><img alt="⭐ 40 stars" src="https://img.shields.io/github/stars/laravel-aaa/Laptop-POS?style=social" /></a> &nbsp;·&nbsp; `Laravel` `React` `TypeScript` `MySQL` `AWS` `Paddle`
-Cloud point-of-sale platform with subscription billing (Paddle), three paid tiers plus a free tier, multi-role accounts (Cashier / Maintainer / Owner), and a responsive UI across all devices and browsers. AWS infrastructure: S3, EC2, RDS, CodePipeline.
+**[PDF Anvil](https://github.com/Ahmad-Alkaf/pdf-anvil)** &nbsp;·&nbsp; `Next.js` `TypeScript` `WebAssembly` `Web Workers` `Cloudflare Workers`
+Free PDF toolbox where every operation runs in the browser; files never leave the device. 21 tools (merge, split, compress, edit, sign, protect, and more) on pdf-lib, pdf.js, and qpdf on WebAssembly. Published in 11 languages, including Arabic (RTL). Live at **[pdf-anvil.com](https://pdf-anvil.com)**.
 
-**[Schedule Builder](https://github.com/Ahmad-Alkaf/Schedule-Builder)** &nbsp;·&nbsp; `Angular` `ASP.NET` `C#` `MSSQL`
-Lecture-schedule construction web app with backtracking-algorithm auto-generation, drag-and-drop manual editing, real-time collision detection with red-flash cues, and HCI-focused keyboard shortcuts. Live at **[schedule-builder.kaflabs.com](https://schedule-builder.kaflabs.com)**.
+**[SetupForge](https://setup-forge.com)** &nbsp;·&nbsp; `Next.js` `TypeScript` `TanStack Query` `C#` `WinForms` `Docker`
+Pick Windows apps from the WinGet and Microsoft Store catalog on the web, and get one custom installer EXE that installs all of them unattended. The server compiles the C# WinForms installer on Linux. Live at **[setup-forge.com](https://setup-forge.com)** (private repo).
 
-**[QR Anvil](https://github.com/Ahmad-Alkaf/qr-anvil)** &nbsp;·&nbsp; `Next.js` `TypeScript` `Clerk` `Prisma` `PostgreSQL`
-QR-code generator with Direct mode (content encoded straight into the QR) and Tracked mode (short-URL redirect with scan analytics — geo, user agent, and editable destinations). Eight QR types (URL, Wi-Fi, vCard, Email, SMS, WhatsApp, PDF, plain text) and three client-side download formats (PNG, SVG, PDF). Live at **[qr-anvil.com](https://qr-anvil.com)**.
+**[QR Anvil](https://github.com/Ahmad-Alkaf/qr-anvil)** &nbsp;·&nbsp; `Next.js` `TypeScript` `Clerk` `Prisma` `PostgreSQL` `Docker`
+Free QR code generator with tracked codes: each scan is logged, and the destination can change after the code is printed. Self-hosted on Docker, Coolify, and Hetzner Cloud, with hourly database backups and a tested restore. Live at **[qr-anvil.com](https://qr-anvil.com)**.
 
-**[PDF Anvil](https://github.com/Ahmad-Alkaf/pdf-anvil)** &nbsp;·&nbsp; `Next.js` `TypeScript` `WebAssembly` `Cloudflare Workers`
-Free PDF toolbox where every operation — merge, split, rotate, organize, compress, edit and sign, protect and unlock, scan to PDF, image↔PDF — runs in the browser; files never leave the device. Published in 11 languages, including Arabic RTL. Live at **[pdf-anvil.com](https://pdf-anvil.com)**.
+CornerTill, PDF Anvil, SetupForge, and QR Anvil are **[KafLabs](https://kaflabs.com)** products.
 
-**[ImageForge](https://github.com/Ahmad-Alkaf/image-utility)** &nbsp;·&nbsp; `Next.js` `TypeScript` `Sharp` `AWS S3` `Clerk`
-Image-processing utility with AI background removal, server-side Sharp processing (resize, format conversion, optimization), client-side compression, EXIF metadata extraction, and batch downloads via JSZip. Storage on AWS S3.
+## Earlier work
 
-**[FileUtility](https://github.com/Ahmad-Alkaf/FileUtility)** &nbsp;·&nbsp; `C#` `.NET`
-File-and-directory manipulation library for .NET with native async / await and automatic retries for transient failures on network drives or cloud-mounted storage.
+**[ACTS — Autism Children Technical System](https://github.com/Ahgaff-level4/ACTS)** &nbsp;·&nbsp; `NestJS` `Angular` `MySQL` `Docker`
+Final-year capstone for the Hadramout Foundation for Autism. It replaced paper-based progress tracking: goals, trainer evaluations, and weekly / monthly / annual reports for parents, in Arabic and English. **Gold Medal among 174 international projects at the RIPC Poster Competition (Feb 2023).**
 
-### Private 🔒
+**[Schedule Builder](https://github.com/Ahmad-Alkaf/Schedule-Builder)** &nbsp;·&nbsp; `Angular` `ASP.NET` `C#`
+Lecture-schedule builder with drag-and-drop editing, backtracking auto-generation of collision-free lectures, and collision cues. Live demo at **[schedule-builder.kaflabs.com](https://schedule-builder.kaflabs.com)**.
 
-**Etamyd** &nbsp;·&nbsp; `TanStack Start` `TypeScript` `Better Auth` `Prisma` `PostgreSQL` `Playwright` `Vitest` `Docker`
-Multi-tenant SaaS for organizations to issue training certificates with JSON-configured templates and QR-code verification. Organization-isolated data for courses, participants, trainers, and certificates. Bilingual Arabic / English with RTL via Paraglide JS. End-to-end tests with Playwright and unit tests with Vitest. Built with a 3-person team. Live at **[etamyd.com](https://etamyd.com)**.
-
-**SetupForge** &nbsp;·&nbsp; `Next.js` `TypeScript` `.NET WinForms`
-Pick Windows apps from the WinGet catalog on the web; the server generates a custom .NET WinForms installer EXE that installs them unattended.
+More projects and case studies: **[ahmed.kaflabs.com](https://ahmed.kaflabs.com)**.
 
 ---
 
@@ -46,15 +42,15 @@ Pick Windows apps from the WinGet catalog on the web; the server generates a cus
 | Area | Stack |
 |---|---|
 | **Languages** | TypeScript, JavaScript, C#, SQL, PHP |
-| **Frontend** | React, Next.js, Tailwind CSS, Shadcn UI, TanStack (Router, Query, Table, Form, Start, Virtual), Angular |
-| **Backend** | Node.js, tRPC, Prisma, PostgreSQL, NestJS, Express, Laravel, ASP.NET |
-| **Desktop & native** | C#, .NET, WinForms, Electron |
-| **QA & testing** | Playwright, Vitest, React Testing Library, Puppeteer |
-| **DevOps & infra** | Docker, GitHub Actions, Coolify, Hetzner Cloud, AWS (S3, EC2, RDS, CodePipeline) |
-| **Auth & integrations** | Better Auth, Clerk, Google Sheets API, Amazon SP-API |
+| **Frontend** | React, Next.js, Tailwind CSS, Shadcn UI, TanStack (Start, Query, Router, Table, Form), Angular |
+| **Backend & data** | Node.js, tRPC, Prisma, PostgreSQL, NestJS, Express, Laravel, ASP.NET, MySQL |
+| **Testing & quality** | Playwright, Vitest, React Testing Library, Zod |
+| **DevOps & cloud** | Docker, GitHub Actions, Cloudflare Workers, Coolify, Hetzner Cloud, AWS, Linux |
+| **Desktop** | C#, .NET, WinForms |
+| **Product** | Arabic RTL + English (i18n), multi-tenancy, role-based access control, Better Auth, Clerk |
 
 ---
 
 **Background** — B.Sc. Computer Information Systems, Al-Ahgaff University (GPA 4.12 / 5; Excellence Certificate for the second-highest GPA in the cohort). Arabic (native), English (fluent).
 
-📫 **[ahmad.h.alkaf@gmail.com](mailto:ahmad.h.alkaf@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/Ahmad-Alkaf)** &nbsp;·&nbsp; **[Portfolio](https://ahmed.kaflabs.com)**
+📫 **[ahmad.h.alkaf@gmail.com](mailto:ahmad.h.alkaf@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/Ahmad-Alkaf)** &nbsp;·&nbsp; **[Portfolio](https://ahmed.kaflabs.com)** &nbsp;·&nbsp; **[Resume](https://ahmed.kaflabs.com/resume/)**
