@@ -2,7 +2,7 @@
 
 Full-stack engineer in Jeddah. I build and run web products with TypeScript, React, Next.js, Node.js, and PostgreSQL. My own products run under [KafLabs](https://kaflabs.com).
 
-At work I build internal tools and features in a private monorepo, so the list below shows only my public projects.
+At work I build internal tools and product features in private repositories, so the list below shows only my public projects.
 
 **Public projects**
 
