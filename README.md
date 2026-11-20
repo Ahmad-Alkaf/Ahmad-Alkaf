@@ -2,7 +2,9 @@
 
 Full-stack engineer in Jeddah. I build and run web products with TypeScript, React, Next.js, Node.js, and PostgreSQL. My own products run under [KafLabs](https://kaflabs.com).
 
-**Live now**
+At work I build internal tools and features in a private monorepo, so the list below shows only my public projects.
+
+**Public projects**
 
 - [Etamyd](https://etamyd.com) — multi-tenant training platform (team)
 - [CornerTill](https://cornertill.com) — cloud point of sale · [![GitHub stars](https://img.shields.io/github/stars/Ahmad-Alkaf/CornerTill?style=social)](https://github.com/Ahmad-Alkaf/CornerTill)
